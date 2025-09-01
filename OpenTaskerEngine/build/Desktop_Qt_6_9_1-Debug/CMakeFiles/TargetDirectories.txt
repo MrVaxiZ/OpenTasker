@@ -1,0 +1,7 @@
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/OpenTaskerEngine.dir
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/edit_cache.dir
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/rebuild_cache.dir
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/list_install_components.dir
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/install.dir
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/install/local.dir
+/home/wiktorkot/Documents/cpp/side/OpenTasker/OpenTaskerEngine/build/Desktop_Qt_6_9_1-Debug/CMakeFiles/install/strip.dir
